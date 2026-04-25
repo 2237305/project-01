@@ -2,9 +2,8 @@ import React from 'react';
 import styles from './AboutPage.module.css';
 
 const team = [
-  { initials: 'A', name: 'Ahmad Al-Hassan', role: 'Front-End & Routing' },
-  { initials: 'S', name: 'Sara Khalil',     role: 'State Management & Filtering' },
-  { initials: 'M', name: 'Mohammed Nasser', role: 'UI Design & Responsiveness' },
+  { initials: 'م', name: 'محمد خليل الشوبكي',  role: 'Front-End & State Management' },
+  { initials: 'م', name: 'مرح سليمان العيشات', role: 'UI Design & Routing' },
 ];
 
 const techStack = [
